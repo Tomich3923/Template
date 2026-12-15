@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 25,
+    "width": 1650,
+    "height": 2200,
+    "isRotated": true,
+    "originalWidth": 1700,
+    "originalHeight": 2200
+  },
+  "imagePath": "image-targets/Cuenca_mex_IMTarget_luminance.jpg",
+  "metadata": null,
+  "name": "Cuenca_mex_IMTarget",
+  "resources": {
+    "originalImage": "Cuenca_mex_IMTarget_original.jpg",
+    "croppedImage": "Cuenca_mex_IMTarget_cropped.jpg",
+    "thumbnailImage": "Cuenca_mex_IMTarget_thumbnail.jpg",
+    "luminanceImage": "Cuenca_mex_IMTarget_luminance.jpg"
+  },
+  "created": 1797317735716,
+  "updated": 1797317735716
+}
